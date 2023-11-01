@@ -1,1 +1,1 @@
-Welcome to the my-final-year-project-admin wiki!
+# Final Year Project - Admin
